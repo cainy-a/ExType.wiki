@@ -41,6 +41,6 @@ The same is true for `char`s, but using the characters for `'1'` and `'0'`, not 
 
 When converting a string to a numeric type, ExType attempts to parse it as either a `long` or `decimal` and then reduce the precision from there. For rules for the precision reduction see *Converting between numeric types* above. If the string cannot be converted into a numeric value then a [`TypeConversionException`](Shared.TypeConversionException) will be thrown.
 
-If converting to a bool, it will first attempt to parse it to a `double`, and then convert that to a bool (See *Converting from numeric types to other types* above). If it fails to parse to a double, then the bool will be if the string is not empty (`return s.Length > 0;`).
+If converting to a bool, it will first attempt to parse it to a `decimal`, and then convert that to a bool (See *Converting from numeric types to other types* above). If it fails to parse to a double, then the bool will be if the string is not empty (`return s.Length > 0;`).
 
 If converting a single character size string to a char, it will just return the char (`return s[0];`), if the string is any other length, a [`TypeConversionException`](Shared.TypeConversionException) will be thrown.
